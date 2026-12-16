@@ -83,7 +83,6 @@ nav a { padding-block: 10px; color: var(--muted); white-space: nowrap; }
 nav a:hover { color: var(--text); }
 nav .nav-cta { color: var(--green); }
 nav .nav-cta:hover { color: var(--text); }
-.short { display: none; }
 
 /* ---------- shared section chrome ---------- */
 
@@ -227,8 +226,7 @@ section + section { border-top: 1px solid var(--line); }
 }
 
 @media (max-width: 720px) {
-  .wide, .long { display: none; }
-  .short { display: inline; }
+  .wide { display: none; }
   .steps { grid-template-columns: minmax(0, 1fr); }
   .steps li { padding: 0 0 0 34px; }
   .steps li::before { top: 4px; }
