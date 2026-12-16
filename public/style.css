@@ -150,9 +150,8 @@ section + section { border-top: 1px solid var(--line); }
 .mods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 40px; }
 .mod { border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); padding: 24px; display: flex; flex-direction: column; transition: border-color 0.2s ease-out; }
 .mod:hover { border-color: var(--line-strong); }
-.mod header { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+.mod header { border-bottom: 1px solid var(--line); padding-bottom: 14px; }
 .mod h3 { font-size: 24px; letter-spacing: -0.01em; }
-.mod header code { font-size: 12px; color: var(--green); letter-spacing: 0.08em; }
 .mod > p { margin-top: 16px; font-size: 17px; color: var(--text); }
 .mod ul { margin-top: 18px; border-top: 1px solid var(--line); }
 .mod li { padding-block: 10px; border-bottom: 1px solid var(--line); font-size: 14.5px; color: var(--muted); display: flex; gap: 10px; }
