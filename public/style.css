@@ -90,7 +90,6 @@ section .wrap { padding-block: clamp(64px, 8vw, 108px); }
 section + section { border-top: 1px solid var(--line); }
 
 .label { font: 400 12.5px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
-.label .n { color: var(--green); margin-right: 12px; }
 
 /* ---------- hero ---------- */
 
