@@ -188,12 +188,10 @@ section + section { border-top: 1px solid var(--line); }
 
 /* ---------- work ---------- */
 
-.work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 40px; }
-.work-grid li { border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); overflow: hidden; transition: border-color 0.2s ease-out; }
+.work-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 40px; }
+.work-grid li { border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); padding: 22px; display: flex; flex-direction: column; gap: 8px; transition: border-color 0.2s ease-out; }
 .work-grid li:hover { border-color: var(--line-strong); }
-.work-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 716; border-bottom: 1px solid var(--line); background: var(--panel); }
-.work-cap { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; }
-.work-name { font: 500 15px var(--mono); color: var(--text); }
+.work-name { font: 500 16px var(--mono); color: var(--text); }
 .work-meta { font: 400 13px var(--mono); color: var(--muted); }
 
 /* ---------- process ---------- */
@@ -251,6 +249,7 @@ section + section { border-top: 1px solid var(--line); }
   .cells { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .acts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 720px) {
