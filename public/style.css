@@ -199,22 +199,11 @@ section + section { border-top: 1px solid var(--line); }
 
 .contact { background: radial-gradient(ellipse 50% 65% at 15% 0%, rgba(74, 222, 128, 0.06), transparent 65%), var(--bg); }
 
-.starts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 40px; }
-.starts a {
-  display: flex; align-items: center; justify-content: space-between; gap: 14px;
-  padding: 18px 20px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius);
-  background: var(--panel);
-  transition: border-color 0.2s ease-out, background 0.2s ease-out;
-}
-.starts a:hover { border-color: var(--green); }
-.starts .cmd { font-size: 13px; color: var(--text); overflow-wrap: anywhere; }
-.starts .go { flex: none; font-size: 18px; color: var(--green); transition: transform 0.2s ease-out; }
-.starts a:hover .go { transform: translateX(4px); }
-
-.or { margin-top: 26px; color: var(--muted); font-size: 15.5px; }
-.address { font: 500 15px var(--mono); color: var(--green); user-select: all; }
+.cmds { margin-top: 40px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--panel); overflow: hidden; }
+.cmds a { display: block; padding: 16px 20px; border-bottom: 1px solid var(--line); font: 400 13.5px var(--mono); color: var(--text); overflow-wrap: anywhere; }
+.cmds a:last-child { border-bottom: 0; }
+.cmds a:hover { background: var(--bg-2); }
+.cmds .cmt { color: var(--muted); margin-left: 0.6em; }
 
 /* ---------- footer ---------- */
 
@@ -236,7 +225,6 @@ section + section { border-top: 1px solid var(--line); }
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
   .cells { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .starts { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 720px) {
@@ -259,5 +247,4 @@ section + section { border-top: 1px solid var(--line); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .caret { animation: none; }
-  .starts .go, .starts a:hover .go { transition: none; transform: none; }
 }
