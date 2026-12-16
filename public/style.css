@@ -199,11 +199,18 @@ section + section { border-top: 1px solid var(--line); }
 
 .contact { background: radial-gradient(ellipse 50% 65% at 15% 0%, rgba(74, 222, 128, 0.06), transparent 65%), var(--bg); }
 
-.cmds { margin-top: 40px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--panel); overflow: hidden; }
-.cmds a { display: block; padding: 16px 20px; border-bottom: 1px solid var(--line); font: 400 13.5px var(--mono); color: var(--text); overflow-wrap: anywhere; }
-.cmds a:last-child { border-bottom: 0; }
-.cmds a:hover { background: var(--bg-2); }
-.cmds .cmt { color: var(--muted); margin-left: 0.6em; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; }
+.acts a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 54px; height: 54px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--muted);
+  transition: border-color 0.2s ease-out, color 0.2s ease-out;
+}
+.acts a:hover { border-color: var(--green); color: var(--green); }
+.acts svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- footer ---------- */
 
