@@ -26,6 +26,13 @@
   font-display: swap;
   src: url('/fonts/ibm-plex-mono-500.woff2') format('woff2');
 }
+/* variable font: covers the header's 400 and 500 weights in one file */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono.woff2') format('woff2');
+}
 
 :root {
   color-scheme: dark;
@@ -40,6 +47,7 @@
   --grid: rgba(231, 237, 232, 0.035);
   --sans: 'IBM Plex Sans', system-ui, sans-serif;
   --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --mono-head: 'JetBrains Mono', ui-monospace, monospace;
   --radius: 10px;
 }
 
@@ -75,10 +83,10 @@ p { text-wrap: pretty; }
 .site-header { position: sticky; top: 0; z-index: 10; background: rgba(6, 8, 7, 0.92); border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 60px; }
 
-.wordmark { display: inline-flex; align-items: center; gap: 9px; font: 500 15px var(--mono); }
+.wordmark { display: inline-flex; align-items: center; gap: 9px; font: 500 15px var(--mono-head); }
 .wordmark::before { content: ""; flex: none; width: 10px; height: 10px; background: var(--green); }
 
-nav { display: flex; align-items: center; gap: clamp(14px, 2.6vw, 30px); font: 400 12.5px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; }
+nav { display: flex; align-items: center; gap: clamp(14px, 2.6vw, 30px); font: 400 12.5px var(--mono-head); letter-spacing: 0.1em; text-transform: uppercase; }
 nav a { padding-block: 10px; color: var(--muted); white-space: nowrap; }
 nav a:hover { color: var(--text); }
 nav .nav-cta { color: var(--green); }
