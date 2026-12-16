@@ -148,6 +148,26 @@ section + section { border-top: 1px solid var(--line); }
 /* ---------- services ---------- */
 
 .mods { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 40px; }
+
+/* rotating copy: two variants share one grid cell and cross-fade on a loop.
+   change --rot to alter the period (one full cycle = both variants). */
+.mods-rotator { --rot: 32s; display: grid; margin-top: 40px; }
+.mods-rotator > .mods { grid-area: 1 / 1; margin-top: 0; animation: mods-a var(--rot) linear infinite; }
+.mods-rotator > .mods + .mods { animation-name: mods-b; }
+@keyframes mods-a {
+  0%, 46%   { opacity: 1; visibility: visible; }
+  50%, 96%  { opacity: 0; visibility: hidden; }
+  100%      { opacity: 1; visibility: visible; }
+}
+@keyframes mods-b {
+  0%, 46%   { opacity: 0; visibility: hidden; }
+  50%, 96%  { opacity: 1; visibility: visible; }
+  100%      { opacity: 0; visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mods-rotator > .mods { animation: none; }
+  .mods-rotator > .mods + .mods { display: none; }
+}
 .mod { border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); padding: 24px; display: flex; flex-direction: column; transition: border-color 0.2s ease-out; }
 .mod:hover { border-color: var(--line-strong); }
 .mod header { border-bottom: 1px solid var(--line); padding-bottom: 14px; }
