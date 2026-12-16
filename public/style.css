@@ -132,6 +132,7 @@ section + section { border-top: 1px solid var(--line); }
 .term-bar code { margin-left: 8px; font-size: 12px; color: var(--muted); }
 .term-body { padding: 18px 20px 22px; font-size: clamp(12px, 1.05vw, 13.5px); line-height: 1.9; overflow-x: auto; }
 .term-body code { color: var(--muted); white-space: pre; }
+.ps1 { color: var(--green); opacity: 0.55; }
 .prompt { color: var(--green); }
 .ok { color: var(--green); }
 .dim { color: var(--text); opacity: 0.55; }
