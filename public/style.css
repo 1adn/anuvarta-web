@@ -193,7 +193,7 @@ section + section { border-top: 1px solid var(--line); }
 .terms .spec > div { display: grid; grid-template-columns: minmax(200px, 300px) 1fr; gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
 .terms dt { font: 500 14px var(--mono); color: var(--green); letter-spacing: 0.04em; }
 .terms dd { color: var(--text); font-size: 17px; }
-.terms .none { color: var(--green); font-family: var(--mono); font-size: 15px; }
+.terms .none { color: var(--text); font-family: var(--mono); font-size: 15px; }
 
 /* ---------- contact ---------- */
 
