@@ -48,7 +48,7 @@ Options -Indexes
   Header always set Cross-Origin-Opener-Policy "same-origin"
   # 'self' covers same-origin /cdn-cgi/ email-decode; Insights keeplisted for CF analytics
   Header always set Content-Security-Policy "default-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
-  Header always set Link "</fonts/ibm-plex-mono-400.woff2>; rel=preload; as=font; type=font/woff2; crossorigin, </fonts/ibm-plex-mono-500.woff2>; rel=preload; as=font; type=font/woff2; crossorigin"
+  Header always set Link "</fonts/ibm-plex-sans-600.woff2>; rel=preload; as=font; type=font/woff2; crossorigin, </fonts/ibm-plex-mono-400.woff2>; rel=preload; as=font; type=font/woff2; crossorigin"
 </IfModule>
 
 # Remove server signature
