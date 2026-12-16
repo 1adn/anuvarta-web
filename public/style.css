@@ -147,7 +147,7 @@ section + section { border-top: 1px solid var(--line); }
 
 /* ---------- services ---------- */
 
-.mods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 40px; }
+.mods { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 40px; }
 .mod { border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); padding: 24px; display: flex; flex-direction: column; transition: border-color 0.2s ease-out; }
 .mod:hover { border-color: var(--line-strong); }
 .mod header { border-bottom: 1px solid var(--line); padding-bottom: 14px; }
@@ -218,11 +218,13 @@ section + section { border-top: 1px solid var(--line); }
 @media (max-width: 1020px) {
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
   .cells { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .mods, .starts { grid-template-columns: minmax(0, 1fr); }
+  .mods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .starts { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 720px) {
   .wide { display: none; }
+  .mods { grid-template-columns: minmax(0, 1fr); }
   .steps { grid-template-columns: minmax(0, 1fr); }
   .steps li { padding: 0 0 0 34px; }
   .steps li::before { top: 4px; }
