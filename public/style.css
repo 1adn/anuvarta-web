@@ -82,8 +82,8 @@ p { text-wrap: pretty; }
 nav { display: flex; align-items: center; gap: clamp(14px, 2.6vw, 30px); font: 400 12.5px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; }
 nav a { padding-block: 10px; color: var(--muted); white-space: nowrap; }
 nav a:hover { color: var(--text); }
-nav .nav-cta { padding: 9px 16px; border: 1px solid var(--green); border-radius: 6px; color: var(--green); }
-nav .nav-cta:hover { background: var(--green); color: var(--bg); }
+nav .nav-cta { color: var(--green); }
+nav .nav-cta:hover { color: var(--text); }
 .short { display: none; }
 
 /* ---------- shared section chrome ---------- */
@@ -245,7 +245,6 @@ section + section { border-top: 1px solid var(--line); }
   .cells { grid-template-columns: minmax(0, 1fr); }
   nav { gap: 12px; font-size: 11.5px; }
   .site-header .wordmark { gap: 7px; font-size: 14px; }
-  nav .nav-cta { padding: 8px 12px; }
   .term-body { padding: 14px 14px 18px; }
 }
 
