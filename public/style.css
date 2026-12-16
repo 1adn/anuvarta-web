@@ -201,7 +201,7 @@ section + section { border-top: 1px solid var(--line); }
 
 .acts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 40px; }
 .acts a {
-  display: flex; flex-direction: column; gap: 14px;
+  display: flex; flex-direction: column; gap: 8px;
   padding: 22px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -210,8 +210,6 @@ section + section { border-top: 1px solid var(--line); }
   transition: border-color 0.2s ease-out;
 }
 .acts a:hover { border-color: var(--line-strong); }
-.acts svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.acts a:hover svg { color: var(--green); }
 .act-label { font: 400 12.5px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 .act-value { font: 400 14.5px var(--mono); color: var(--text); overflow-wrap: anywhere; }
 
