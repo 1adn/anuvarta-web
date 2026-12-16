@@ -7,9 +7,9 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#12151A">
 <title>anuvarta: custom web, cloud and automation systems</title>
-<meta name="description" content="anuvarta designs and builds custom websites, booking systems, cloud infrastructure and automation around the way your business works.">
+<meta name="description" content="custom websites, cloud and automation built around the way your business works.">
 <meta property="og:title" content="anuvarta: custom web, cloud and automation systems">
-<meta property="og:description" content="anuvarta designs and builds custom websites, booking systems, cloud infrastructure and automation around the way your business works.">
+<meta property="og:description" content="custom websites, cloud and automation built around the way your business works.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://anuvarta.com/">
 <meta property="og:image" content="https://anuvarta.com/og-image.png?v=2">
@@ -22,7 +22,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/ibm-plex-mono-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=19">
+<link rel="stylesheet" href="/style.css?v=20">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,124 +40,82 @@
 <body>
   <a class="skip" href="#main">skip to content</a>
 
-  <header class="site-header wrap">
-    <a href="/" class="wordmark" aria-label="anuvarta home">anuvarta</a>
-    <nav aria-label="main">
-      <a href="/about">about</a>
-      <a href="/work">work</a>
-      <a href="/contact">contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap">
+      <a href="/" class="wordmark" aria-label="anuvarta home">anuvarta</a>
+      <nav aria-label="main">
+        <a href="#work">work</a>
+        <a href="#services">services</a>
+        <a href="#contact">contact</a>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
     <section class="hero wrap">
+      <h1>systems built around the way you work.</h1>
       <div>
-        <h1>systems built around the way you work.</h1>
-        <p class="lede">anuvarta designs and builds custom websites, booking systems, cloud infrastructure and automation. you own all of it.</p>
-        <p class="actions">
-          <a class="button" href="/contact">start a project</a>
-          <a class="more" href="/work">see our work</a>
-        </p>
-      </div>
-      <pre class="yaml" aria-label="what we build"><b>stack</b>:
-  <a href="#web"><b>web</b>:</a>
-    <i>-</i> business-sites
-    <i>-</i> e-commerce
-    <i>-</i> reservation-systems
-  <a href="#cloud"><b>cloud</b>:</a>
-    <i>-</i> infra-setup
-    <i>-</i> cost-optimizations
-  <a href="#core"><b>core</b>:</a>
-    <i>-</i> system-engineering
-    <i>-</i> automation
-    <i>-</i> advanced-security</pre>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <div class="heading">
-          <h2>selected work</h2>
-          <a class="more" href="/work">all work</a>
-        </div>
-        <div class="work-grid">
-        <article id="hotel-winfield">
-          <img src="/images/hotel-winfield.webp" width="1200" height="716" alt="hotel winfield website homepage" loading="lazy">
-          <div>
-            <h3>hotel winfield</h3>
-            <p class="place">delgoda, sri lanka</p>
-            <p>booking and content system for a lakeside hotel. rooms, event spaces and garden dining, presented for direct reservations.</p>
-          </div>
-        </article>
-        <article id="books-and-beans">
-          <img src="/images/books-and-beans.webp" width="1200" height="716" alt="books &amp; beans website homepage" loading="lazy">
-          <div>
-            <h3>books &amp; beans</h3>
-            <p class="place">kelaniya, sri lanka</p>
-            <p>reservation and storefront system for a café-bookshop, with a live menu, table booking and social-driven discovery.</p>
-          </div>
-        </article>
-        <article id="cognitive-eagle">
-          <img src="/images/cognitive-eagle.webp" width="1200" height="716" alt="cognitive eagle website homepage" loading="lazy">
-          <div>
-            <h3>cognitive eagle</h3>
-            <p class="place">rajagiriya, sri lanka</p>
-            <p>client-facing platform for a licensed security firm: service catalogue, client roster and compliance credentials for corporate procurement.</p>
-          </div>
-        </article>
-        <article id="ezigo-rentals">
-          <img src="/images/ezigo-rentals.webp" width="1200" height="716" alt="ezigo rentals website homepage" loading="lazy">
-          <div>
-            <h3>ezigo rentals</h3>
-            <p class="place">hobart, tasmania</p>
-            <p>booking and fleet system for airport car rental: reservation flow, vehicle inventory and WhatsApp-coordinated handover.</p>
-          </div>
-        </article>
-        </div>
+        <p>custom web, cloud and automation. you own all of it.</p>
+        <a class="button" href="#contact">start a project</a>
       </div>
     </section>
 
-    <section class="wrap services">
+    <section id="work" class="wrap">
+      <h2 class="sr">selected work</h2>
+      <div class="work-grid">
+        <figure>
+          <img src="/images/hotel-winfield.webp" width="1200" height="716" alt="hotel winfield website">
+          <figcaption><h3>hotel winfield</h3><p>bookings for a lakeside hotel · sri lanka</p></figcaption>
+        </figure>
+        <figure>
+          <img src="/images/books-and-beans.webp" width="1200" height="716" alt="books &amp; beans website">
+          <figcaption><h3>books &amp; beans</h3><p>reservations for a café-bookshop · sri lanka</p></figcaption>
+        </figure>
+        <figure>
+          <img src="/images/cognitive-eagle.webp" width="1200" height="716" alt="cognitive eagle website" loading="lazy">
+          <figcaption><h3>cognitive eagle</h3><p>client platform for a security firm · sri lanka</p></figcaption>
+        </figure>
+        <figure>
+          <img src="/images/ezigo-rentals.webp?v=2" width="1200" height="716" alt="ezigo rentals website" loading="lazy">
+          <figcaption><h3>ezigo rentals</h3><p>fleet and bookings for car rental · tasmania</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="wrap">
       <h2>what we build</h2>
-      <div class="columns">
-        <div id="web">
-          <h3>web</h3>
-          <p>business sites, online stores and reservation systems that let customers book and buy from you directly.</p>
+      <p>transparent pricing. full ownership. no vendor lock.</p>
+      <div class="stack">
+        <div>
+          <h3>web:</h3>
+          <ul><li>business-sites</li><li>e-commerce</li><li>reservation-systems</li></ul>
         </div>
-        <div id="cloud">
-          <h3>cloud</h3>
-          <p>infrastructure set up properly from the start, or an existing setup reworked so it costs less to run.</p>
+        <div>
+          <h3>cloud:</h3>
+          <ul><li>infra-setup</li><li>cost-optimizations</li></ul>
         </div>
-        <div id="core">
-          <h3>core</h3>
-          <p>backend systems, data pipelines, secure api integrations and automation behind your daily operations.</p>
+        <div>
+          <h3>core:</h3>
+          <ul><li>system-engineering</li><li>automation</li><li>advanced-security</li></ul>
         </div>
       </div>
     </section>
 
-    <section class="wrap terms">
-      <h2>what you can count on</h2>
-      <dl>
-        <div><dt>transparent pricing</dt><dd>you know what the work costs.</dd></div>
-        <div><dt>full ownership</dt><dd>the finished project belongs to you.</dd></div>
-        <div><dt>no vendor lock</dt><dd>you’re free to run it, change it or move it without us.</dd></div>
-      </dl>
-    </section>
-
-    <section class="cta">
+    <section id="contact" class="cta">
       <div class="wrap">
-        <h2>tell us what you’re building and where it hurts.</h2>
-        <p>we’ll reply with a clear next step.</p>
-        <a class="button" href="mailto:dev@anuvarta.com">email dev@anuvarta.com</a>
+        <h2>outgrowing your tools?</h2>
+        <p>tell us where it hurts. we’ll reply with a clear next step.</p>
+        <div class="actions">
+          <a class="button" href="mailto:dev@anuvarta.com?subject=project%20enquiry&amp;body=what%20we%20do%3A%0D%0A%0D%0Awhat%20isn%27t%20working%3A%0D%0A%0D%0Adeadline%20or%20budget%3A%0D%0A">write to us</a>
+          <span class="address">dev@anuvarta.com</span>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <span class="wordmark">anuvarta</span>
-      <span>strive with earnestness</span>
-      <a href="mailto:dev@anuvarta.com">dev@anuvarta.com</a>
-    </div>
+  <footer class="site-footer wrap">
+    <span class="wordmark">anuvarta</span>
+    <span>strive with earnestness</span>
   </footer>
 </body>
 </html>
